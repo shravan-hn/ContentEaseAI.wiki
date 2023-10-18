@@ -57,6 +57,8 @@ The web application serves as the primary interface for our users. Our authentic
 4. **Token Extraction**: The `onSignIn` callback method activates post-authentication, which then captures and extracts the ID token.
 5. **Backend Communication**: The ID token, rather than the access token, is securely sent to our backend. This token serves as a proof of the user's authentication.
 
+![image](https://github.com/shravan-hn/ContentEaseAI/assets/97937006/906a2caf-8a0e-4fe8-ae65-5229feb8fd7d)
+
 ---
 
 ## 3. Backend Flow: Signup & Login
